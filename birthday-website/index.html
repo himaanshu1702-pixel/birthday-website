@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A Surprise For You 🎂</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="extra.css">
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+  <canvas id="confetti"></canvas>
+
+  <!-- background video for the first two pages -->
+<div id="startBg" class="start-bg">
+  <video id="startVideo" src="assets/video/startbg.mp4" autoplay muted loop playsinline></video>
+  <div class="bg-overlay"></div>
+</div>
+
+  <!-- background videos (start after she chooses a song) -->
+  <div id="bgVideos" class="bg-videos">
+    <video id="bgVideo1" src="assets/video/bgvideo1.mp4" muted playsinline preload="auto"></video>
+    <video id="bgVideo2" class="rotated" src="assets/video/bgvideo2.mp4" muted playsinline preload="auto"></video>
+    <div class="bg-overlay"></div>
+  </div>
+
+  <!-- Spider-Man hanging from the top -->
+<div id="spidey" class="spidey">
+  <div class="spidey-swing">
+    <div class="spidey-thread"></div>
+    <img src="assets/images/spiderman.png" alt="Spider-Man">
+  </div>
+</div>
+
+<!-- pixel scene: boy brings a gift to the girl -->
+<div id="scene" class="scene">
+  <div id="boy" class="boy">
+    <div class="bob">
+      <div id="boySprite"></div>
+      <div id="giftSprite" class="gift-held"></div>
+    </div>
+  </div>
+  <div id="girl" class="girl"><div id="girlSprite"></div></div>
+  <div id="hearts" class="hearts"></div>
+  <div id="bubble" class="bubble">HAPPY BIRTHDAY BABY!</div>
+</div>
+
+  <!-- STEP 1: the question -->
+  <section id="step1" class="card active">
+    <h1>Are you excited for the surprise? 🎁</h1>
+    <div class="buttons">
+      <button id="yesBtn" class="btn yes">Yes 💖</button>
+      <button id="noBtn" class="btn no">No 😒</button>
+    </div>
+
+    <div id="videoBox" class="video-box">
+      <p>Say Yes😒 !!</p>
+      <video id="surpriseVideo" src="assets/video/surprise.mp4" playsinline loop></video>
+    </div>
+  </section>
+
+  <!-- STEP 2: choose a song -->
+  <section id="step2" class="card wide">
+    <h1>Which song should we play first? 🎶</h1>
+    <div id="carousel" class="carousel"></div>
+    <p id="songTitle" class="song-title"></p>
+    <p class="hint">Hover to preview • Click the middle card to choose</p>
+  </section>
+
+  <!-- Now playing bar -->
+<div id="nowPlaying" class="now-playing">
+  <img id="npCover" class="np-cover" src="" alt="">
+  <div class="np-main">
+    <div id="npTitle" class="np-title"></div>
+    <div id="npArtist" class="np-artist"></div>
+
+    <div id="npBar" class="np-bar"><div id="npFill" class="np-fill"></div></div>
+    <div class="np-times"><span id="npCur">0:00</span><span id="npRem">-0:00</span></div>
+
+    <div class="np-controls">
+      <button id="npPrev" aria-label="Previous">
+        <svg viewBox="0 0 24 24"><path d="M11 6v12l-8.5-6zM20 6v12l-8.5-6z"/></svg>
+      </button>
+      <button id="npToggle" aria-label="Play / Pause">
+        <svg viewBox="0 0 24 24"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>
+      </button>
+      <button id="npNext" aria-label="Next">
+        <svg viewBox="0 0 24 24"><path d="M13 6v12l8.5-6zM4 6v12l8.5-6z"/></svg>
+      </button>
+    </div>
+  </div>
+</div>
+
+  <script src="script.js"></script>
+  <script src="extra.js"></script>
+</body>
+</html>
